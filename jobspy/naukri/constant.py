@@ -1,0 +1,20 @@
+headers = {
+  'accept': 'application/json',
+  'accept-language': 'en-US,en;q=0.5',
+  'appid': '109',
+  'clientid': 'd3skt0p',
+  'content-type': 'application/json',
+  'gid': 'LOCATION,INDUSTRY,EDUCATION,FAREA_ROLE',
+  'nkparam': 'S3tAX7X5l46AiNCXVtTMPAWbFIBkIEzwt2gJP/3Za+3FMdrV/E/Rm6plpmGVJRiPxWquKHLP8v5UEhSvAbirxA==',
+  'priority': 'u=1, i',
+  'referer': 'https://www.naukri.com',
+  'sec-ch-ua': '"Chromium";v="140", "Not=A?Brand";v="24", "Brave";v="140"',
+  'sec-ch-ua-mobile': '?0',
+  'sec-ch-ua-platform': '"Windows"',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-origin',
+  'sec-gpc': '1',
+  'systemid': 'Naukri',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
+}

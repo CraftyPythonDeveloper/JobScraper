@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "python-jobspy"
+version = "1.1.82"
+description = "Job scraper for LinkedIn, Indeed, Glassdoor, ZipRecruiter & Bayt"
+authors = [
+    { name = "Cullen Watson", email = "cullen@cullenwatson.com" },
+    { name = "Zachary Hampton", email = "zachary@zacharysproducts.com" },
+]
+requires-python = "~=3.10"
+readme = "README.md"
+keywords = [
+    "jobs-scraper",
+    "linkedin",
+    "indeed",
+    "glassdoor",
+    "ziprecruiter",
+    "bayt",
+    "naukri",
+]
+dependencies = [
+    "requests>=2.31.0,<3",
+    "beautifulsoup4>=4.12.2,<5",
+    "pandas>=2.1.0,<3",
+    "NUMPY==1.26.3",
+    "pydantic>=2.3.0,<3",
+    "tls-client>=1.0.1,<2",
+    "markdownify>=1.1.0,<2",
+    "regex>=2024.4.28,<2025",
+    "sqlalchemy>=2.0.43",
+    "mssql>=1.0.1",
+    "notebook>=7.2.2",
+    "pip>=25.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/cullenwatson/JobSpy"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.0.0,<2",
+    "black",
+    "pre-commit",
+]
+
+[tool.hatch.build.targets.sdist]
+include = ["jobspy"]
+
+[tool.hatch.build.targets.wheel]
+include = ["jobspy"]
+
+[tool.black]
+line-length = 88
